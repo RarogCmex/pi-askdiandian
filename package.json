@@ -1,0 +1,39 @@
+{
+  "name": "@rarogcmex/pi-askdiandian",
+  "version": "0.1.0",
+  "description": "askdiandian (Dots Studio) provider for pi — dots3-note-prev via the api-key header, chat_template enable_thinking control, /login, a /v1/models overlay and a readable auth error layer.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "askdiandian",
+    "dots-studio",
+    "openai-compat"
+  ],
+  "scripts": {
+    "test": "node --test --import ./test/no-network.ts 'test/*.test.ts'",
+    "typecheck": "tsc -p tsconfig.json",
+    "check": "npm run typecheck && npm test",
+    "live": "node live/check.ts",
+    "readme:check": "node scripts/sync-readme-model-table.mjs --check",
+    "readme:sync": "node scripts/sync-readme-model-table.mjs"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  }
+}
