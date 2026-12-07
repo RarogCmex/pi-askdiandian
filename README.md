@@ -24,7 +24,7 @@ carries Bearer; entry tests drive the hook).
 
 ```bash
 node scripts/link-pi.mjs     # one-time: symlinks pi's own packages for typecheck/tests
-pi install /path/to/pi-askdiandian
+pi install git:github.com/RarogCmex/pi-askdiandian@main
 export ASKDIANDIAN_API_KEY=… # or /login askdiandian
 ```
 
