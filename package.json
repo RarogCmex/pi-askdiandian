@@ -1,6 +1,6 @@
 {
   "name": "@rarogcmex/pi-askdiandian",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "askdiandian (Dots Studio) provider for pi — dots3-note-prev via the api-key header, chat_template enable_thinking control, /login, a /v1/models overlay and a readable auth error layer.",
   "type": "module",
   "license": "MIT",
